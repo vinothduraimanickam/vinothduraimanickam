@@ -65,7 +65,7 @@
 ## 📫 Connect with Me
 - 📧 Email: [vinothduraimanickam@gmail.com](mailto:vinothduraimanickam@gmail.com)  
 - 📱 Phone: +91-8925673730  
-- [LinkedIn](https://www.linkedin.com/in/vinoth-duraimanickam-850455377?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)  
+- [LinkedIn]([https://www.linkedin.com/in/vinoth-duraimanickam-850455377?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app](https://www.linkedin.com/in/vinothduraimanickam1/))  
 
 ---
 
