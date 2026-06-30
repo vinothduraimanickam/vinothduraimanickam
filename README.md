@@ -1,72 +1,144 @@
-# Hi There, I'm Vinoth Duraimanickam 👋  
+# Hi There, I'm Vinoth Duraimanickam 👋
 
-**Data Analyst | Power BI Developer**  
-
-<img src="https://imarticus.org/blog/wp-content/uploads/2019/05/daonline.gif" alt="Data Analytics GIF" style="width:100%; max-width:100%;"/>
-
+**Junior Database Engineer | SQL Developer | ETL Tester**
 
 ---
 
-## 📝 About Me
-- B.E in Electronics and Communication Engineering (ECE)  
-- Passionate about **data analysis, visualization, and building actionable insights**  
-- Currently learning Advanced SQL, Advanced Python, NumPy, Pandas, Tableau, and MongoDB  
-- Eager to contribute to real-world projects and grow as a data professional  
+# 📝 About Me
+
+- 🎓 B.E. in Electronics and Communication Engineering (ECE)
+- 💻 Passionate about Database Development, SQL, Data Validation, and Query Optimization
+- 🗄️ Built an end-to-end **E-Commerce Database Design & Sales Analytics** project using MySQL
+- 📚 Currently learning Python, Data Engineering, Data Warehousing, Apache Spark, and Cloud Technologies
+- 🚀 Actively seeking opportunities as a **Junior Database Engineer**, **SQL Developer**, or **ETL Tester**
 
 ---
 
-## 🛠 Skills
-![Data Visualization](https://img.shields.io/badge/-Data_Visualization-4B0082?style=for-the-badge&logo=tableau&logoColor=white)
-![Data Modeling](https://img.shields.io/badge/-Data_Modeling-FF8C00?style=for-the-badge&logo=powerbi&logoColor=black)
-![Data Cleaning](https://img.shields.io/badge/-Data_Cleaning-008080?style=for-the-badge&logo=powerbi&logoColor=white)
-![DAX](https://img.shields.io/badge/-DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) 
-![Dashboards](https://img.shields.io/badge/-Dashboards-FF8C00?style=for-the-badge&logo=powerbi&logoColor=black)
-![Reports](https://img.shields.io/badge/-Reports-4B0082?style=for-the-badge&logo=tableau&logoColor=white)
-![Python](https://img.shields.io/badge/-Python_Basics-3776AB?style=for-the-badge&logo=python&logoColor=white)
+# 🛠 Technical Skills
+
 ![SQL](https://img.shields.io/badge/-SQL-CC2927?style=for-the-badge&logo=mysql&logoColor=white)
-![Excel](https://img.shields.io/badge/-Excel-217346?style=for-the-badge&logo=excel&logoColor=white)
-![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/-SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Database Design](https://img.shields.io/badge/-Database_Design-00599C?style=for-the-badge)
+![Database Testing](https://img.shields.io/badge/-Database_Testing-6A5ACD?style=for-the-badge)
+![ETL Testing](https://img.shields.io/badge/-ETL_Testing-228B22?style=for-the-badge)
+![Data Validation](https://img.shields.io/badge/-Data_Validation-008080?style=for-the-badge)
+![Query Optimization](https://img.shields.io/badge/-Query_Optimization-FF8C00?style=for-the-badge)
+![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-## 🧰 Tools I Use
+# 🧰 Tools I Use
+
 <p>
-  <img src="https://img.icons8.com/fluency/96/power-bi-2021.png" width="50" height="50"/>
-  <img src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png" width="50" height="50"/>
-  <img src="https://img.utdstc.com/icon/f6f/11c/f6f11c75fda63dd454fa5db9610a77cfd6752be4db11010f2e4252551a4abccd:100" width="50" height="50"/>
-  <img src="https://upload.wikimedia.org/wikipedia/en/thumb/b/bc/MSSQL_SSMS_21_icon.png/250px-MSSQL_SSMS_21_icon.png" width="50" height="50"/>
-  <img src="https://img.icons8.com/color/48/git.png" width="50" height="50"/>
-  <img src="https://img.icons8.com/ios-filled/50/github.png" width="50" height="50"/>
-  <img src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/24/external-kaggle-an-online-community-of-data-scientists-and-machine-learners-owned-by-google-logo-color-tal-revivo.png" width="50" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50"/>
+  <img src="https://upload.wikimedia.org/wikipedia/en/thumb/b/bc/MSSQL_SSMS_21_icon.png/250px-MSSQL_SSMS_21_icon.png" width="50"/>
+  <img src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png" width="50"/>
+  <img src="https://img.icons8.com/color/48/git.png" width="50"/>
+  <img src="https://img.icons8.com/ios-filled/50/github.png" width="50"/>
+  <img src="https://img.icons8.com/color/48/jira.png" width="50"/>
+  <img src="https://img.icons8.com/color/48/power-bi.png" width="50"/>
+  <img src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/24/external-kaggle-an-online-community-of-data-scientists-and-machine-learners-owned-by-google-logo-color-tal-revivo.png" width="50"/>
 </p>
 
 ---
 
-## 📚 Currently Learning
+# 📚 Currently Learning
+
 <p>
-  <img src="https://img.icons8.com/fluency/48/sql.png" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="50" height="50"/>
-  <img src="https://img.icons8.com/color/48/tableau-software.png" width="50" height="50"/>
-  <img src="https://img.icons8.com/color/48/google-looker.png" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="50" height="50"/>
+  <img src="https://img.icons8.com/color/96/linux--v1.png" width="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="50"/>
+  <img src="https://companieslogo.com/img/orig/INFA-c4767c1c.png?t=1720244492" width="50"/>
+  <img src="https://companieslogo.com/img/orig/TLND-0205ddfd.png?t=1720244494" width="50"/>
+  <img src="https://img.icons8.com/color/96/teradata.png" width="50"/>
+  <img src="https://img.icons8.com/color/48/hadoop-distributed-file-system.png" width="50"/>
+  <img src="https://img.icons8.com/color/480/apache-spark.png" width="50"/>
+  <img src="https://img.icons8.com/color/480/amazon-web-services.png" width="50"/>
+  <img src="https://img.icons8.com/color/96/azure-1.png" width="50"/>
+  <img src="https://img.icons8.com/color/96/google-cloud.png" width="50"/>
+  <img src="https://img.icons8.com/fluency/96/apache-airflow.png" width="50"/>
+  <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/snowflake-color.png" width="50"/>
+  <img src="https://images.seeklogo.com/logo-png/43/1/dbt-logo-png_seeklogo-431111.png" width="50"/>
+  <img src="https://az-icons.com/export/icons/d180faa9ddc77cb9e841ff02998e5e21.svg" width="50"/>
+  <img src="https://kafka.apache.org/logos/kafka-logo-tall.png" width="50"/>
 </p>
 
 ---
 
-## 📂 Projects
-- 🏦 **Bank Customer Churn Analysis** – Analyzed churn patterns and built interactive dashboards  
-- 🏏 **IPL 2025 Players Perfomance Analysis** – Explored player performance and recommended best picks  
-- 📊 *More projects coming soon…*  
+# 📂 Featured Projects
+
+## 🛒 E-Commerce Database Design & Sales Analytics using MySQL
+
+Designed and developed a complete relational E-Commerce database from scratch.
+
+### Highlights
+
+- Database Design
+- Data Import from CSV Files
+- Data Cleaning & Transformation
+- Data Validation
+- Foreign Keys & Relationships
+- 100+ SQL Business Queries
+- CTEs
+- Window Functions
+- Views
+- Stored Procedures
+- Constraints
+- Query Optimization using Indexes & EXPLAIN
+- Complete Documentation & ER Diagram
+
+**Tech Stack**
+
+`MySQL` `SQL` `Database Design` `Data Validation` `Query Optimization`
 
 ---
 
-## 📫 Connect with Me
-- 📧 Email: [vinothduraimanickam@gmail.com](mailto:vinothduraimanickam@gmail.com)  
-- 📱 Phone: +91-8925673730  
-- [LinkedIn]([https://www.linkedin.com/in/vinoth-duraimanickam-850455377?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app](https://www.linkedin.com/in/vinothduraimanickam1/))  
+## 🏏 IPL Player Performance Analysis
+
+Analyzed IPL player performance using SQL and Power BI to identify top-performing players and generate interactive insights.
+
+**Tech Stack**
+
+`SQL` `Power BI` `Excel`
 
 ---
 
-✨ *As an aspiring data analyst, I’m excited to keep learning, building projects, and turning data into meaningful stories.*  
+# 🎯 Core Competencies
+
+- Relational Database Design
+- SQL Query Development
+- Database Testing
+- ETL Testing Concepts
+- Data Cleaning & Validation
+- Business Analysis
+- Query Optimization
+- Performance Tuning
+- Technical Documentation
+- Git Version Control
+
+---
+
+# 📫 Connect with Me
+
+📧 **Email**
+
+vinothduraimanickam@gmail.com
+
+💼 **LinkedIn**
+
+https://www.linkedin.com/in/vinothduraimanickam
+
+💻 **GitHub**
+
+https://github.com/vinothduraimanickam
+
+---
+
+## 🚀 Career Objective
+
+I'm passionate about building efficient databases, writing optimized SQL queries, and solving business problems using data. I'm currently seeking opportunities as a **Junior Database Engineer**, **SQL Developer**, or **ETL Tester**, where I can continue learning while contributing to real-world database and data engineering projects.
+
+---
+
+⭐ **Thanks for visiting my profile! Feel free to explore my repositories and connect with me.**
