@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/vinothduraimanickam/vinothduraimanickam/7db23c18a513ad7bd128ad6cff0ecb808f4ca314/assets/vfx-title.svg" width="100%" alt="Vinoth Duraimanickam | Prep-Comp Artist | Ravenclaw" />
+<img src="https://raw.githubusercontent.com/vinothduraimanickam/vinothduraimanickam/90b38f4be2f1e8b71188cc211db6affcf4bb17b6/assets/vfx-title.svg" width="100%" alt="Vinoth Duraimanickam | VFX Artist | Prep-Comp | Ravenclaw" />
 
 <p align="center">
   <strong>Feature Films &nbsp; / &nbsp; OTT Series &nbsp; / &nbsp; Commercials</strong><br/>
