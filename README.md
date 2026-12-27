@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/vinothduraimanickam/vinothduraimanickam/c060fc69356793d7073bf1a8493cc52a01017298/assets/vfx-title.svg" width="100%" alt="Vinoth Duraimanickam | Prep-Comp Artist | Ravenclaw — Expecto Patronum" />
+<img src="https://raw.githubusercontent.com/vinothduraimanickam/vinothduraimanickam/d15194ee94f5e15f5453c41b29ceae7aaf05d6e3/assets/vfx-title.svg" width="100%" alt="Vinoth Duraimanickam | Prep-Comp Artist | Ravenclaw" />
 
 <p align="center">
   <strong>Feature Films &nbsp; / &nbsp; OTT Series &nbsp; / &nbsp; Commercials</strong><br/>
