@@ -1,74 +1,60 @@
-<p align="center">
-  <img src="./assets/vfx-title.svg" width="100%" alt="Vinoth Duraimanickam — VFX Artist specializing in Prep and Compositing" />
-</p>
+<img src="./assets/vfx-title.svg" width="100%" alt="Vinoth Duraimanickam | Prep-Comp Artist" />
 
 <p align="center">
-  <strong>VFX Prep–Comp Artist</strong><br/>
-  <strong>Feature films &nbsp; · &nbsp; Streaming series &nbsp; · &nbsp; Commercials</strong><br/>
-  <a href="https://www.linkedin.com/in/vinothduraimanickam">LinkedIn</a> &nbsp; / &nbsp; <a href="mailto:vinothduraimanickam@gmail.com">Email me</a>
+  <strong>Feature Films &nbsp; / &nbsp; OTT Series &nbsp; / &nbsp; Commercials</strong><br/>
+  <a href="https://www.linkedin.com/in/vinothduraimanickam">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:vinothduraimanickam@gmail.com">Email</a> &nbsp; · &nbsp; <a href="#shot-breakdown">Shot breakdown</a>
 </p>
 
-## 🎬 Prep & Compositing
+# Prep-Comp
 
-Hi, I’m Vinoth, a **mid-level VFX artist** with **3+ years of experience** on Indian and international productions. My main focus is **Prep–Comp**. I prepare clean plates, track surfaces and work part-time as a compositor in NukeX.
+I’m **Vinoth Duraimanickam**, a mid-level VFX artist with **3+ years of experience** across Indian and international productions. I specialize in shot prep and work part-time as a compositor in **NukeX**.
 
-My favorite part of a cleanup is seeing the repair hold up in motion. I use paint for the finer details, like restoring a soft edge where a wire crosses a moving shoulder.
+When I watch a shot back, I look at what moves. Does a reflection still travel across the glass? Does the texture stay locked to the wall as the camera turns? Those small details tell me whether a cleanup works.
 
-## 🎞️ What I work on
+## 01 &nbsp; / &nbsp; Prep
 
-| Specialty | What I pay attention to |
+I start by finding the cleanest view of the area I need to rebuild. Sometimes the camera reveals it a few frames later. Other times I assemble a clean plate from several parts of the shot.
+
+| Task | My approach |
 | :--- | :--- |
-| **Prep** | Tracking surfaces and building clean plates that follow the camera move. |
-| **Compositing** | Integrating patches into the original footage in NukeX, matching edges, grain and motion blur. |
-| **Wire & rig removal** | Rebuilding the surfaces behind the rig while keeping moving edges intact. |
-| **Object & reflection removal** | Replacing unwanted details while preserving the light, texture and reflections that belong in the shot. |
-| **Clean plates & patches** | Finding usable detail in nearby frames and rebuilding areas the camera never sees clearly. |
-| **Marker cleanup** | Following the surface as it moves so the repair stays in place when the perspective changes. |
-| **Beauty & detail work** | Making small corrections while retaining natural skin texture, then checking for flicker in motion. |
+| **2D & 3D tracking** | Separate camera movement from the movement of objects in the scene. |
+| **Clean plate creation** | Combine usable pieces of the original footage while preserving texture, perspective and lighting. |
+| **Wire, rig & marker removal** | Break the cleanup into surfaces so each repair follows the right motion. |
+| **Object & reflection removal** | Isolate the distraction while keeping the shadows and reflections that belong in the scene. |
 
-**Supporting skill · Paint** — I use Silhouette for frame-by-frame fixes, dust and scratch removal, and edge repairs.
+## 02 &nbsp; / &nbsp; Comp
 
-## 🔍 Shot breakdown · A wire crosses a moving actor
+In **NukeX**, I bring the prepared elements back into the shot. I check the result at three scales.
 
-*An illustrative workflow for a camera move past a textured wall.*
+- **At the edge** — Match softness and motion blur where foreground objects cross the repair.
+- **Across the frame** — Balance brightness, colour and grain against the surrounding plate.
+- **Over time** — Play the sequence at speed to catch drift, flicker or a patch that looks frozen.
 
-**01 &nbsp; / &nbsp; Read the shot**  
-I scrub through the sequence to see when the wire crosses the actor. I look for frames where the wall is visible and mark the moments when the wire touches the silhouette.
+## 03 &nbsp; / &nbsp; Paint
 
-**02 &nbsp; / &nbsp; Track the wall**  
-I track a textured area of the wall in Mocha Pro. Before painting, I check the track against a fixed detail like a mortar joint. If the track drifts, the repair will drift too.
+**Secondary specialty** · I use **Silhouette** for precise frame-by-frame work. That includes beauty cleanup, dust and scratch removal, and restoring small details where a tracked patch falls short.
 
-**03 &nbsp; / &nbsp; Rebuild the background**  
-I borrow clean brickwork from another frame and line up the mortar joints. I check for repeated patterns that could give away the patch.
+---
 
-**04 &nbsp; / &nbsp; Restore the moving edge**  
-The shoulder moves independently of the wall. I treat it as a separate paint task, working frame by frame in Silhouette where the wire overlaps the fabric and its blurred edge.
+## Shot breakdown
 
-**05 &nbsp; / &nbsp; Composite and review in motion**  
-In NukeX, I match the patch to the surrounding plate and play the shot at full speed. A still frame can hide a sliding texture or a flickering edge.
+### Removing a tracking marker from a moving car window
 
-<details>
-<summary><strong>✓ &nbsp; My final playback checklist</strong></summary>
+*Illustrative workflow · Mocha Pro → NukeX → Silhouette as needed*
 
-- Does the patch stay locked to the surface throughout the camera move?
-- Do the repaired edges follow the original motion blur?
-- Does the grain match the surrounding plate and change naturally each frame?
-- Do shadows and highlights travel across the repair without interruption?
-- Can I spot a seam when I toggle between the original and the cleanup?
+The marker stays fixed to the glass while the reflection of a building slides across it. A single patch attached to the window would freeze part of the reflection.
 
-</details>
+**Prep** · I track the window in Mocha Pro, using the frame as a reference. In the stabilized view, I can see how the reflection moves independently of the glass.
 
-## 🧰 Tools I use
+**Comp** · I use nearby frames to reconstruct the missing part of the reflection in NukeX. I match the moving lines of the building, then bring the repair back into the original camera move.
 
-| NukeX | Silhouette | Mocha Pro |
-| :--- | :--- | :--- |
-| Compositing, clean plate assembly and patch integration | Frame-by-frame paint, detail fixes and edge repairs | Planar tracking, stabilization and tracking patches back into the shot |
+**Paint** · If a thin edge still breaks up for a few frames, I touch up just those frames in Silhouette.
 
-**Tracking skills** &nbsp; · &nbsp; 2D tracking &nbsp; · &nbsp; 3D tracking
+> **Playback check** · I follow one reflected line as it passes through the former marker position. It should travel at the same speed and keep its shape all the way across.
 
 ---
 
 <p align="center">
-  <strong>Working on a shot that needs prep or compositing?</strong><br/>
-  <a href="mailto:vinothduraimanickam@gmail.com">Get in touch</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/vinothduraimanickam">Connect on LinkedIn</a>
+  <strong>Let’s talk about your next shot.</strong><br/>
+  <a href="mailto:vinothduraimanickam@gmail.com">Email Vinoth</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/vinothduraimanickam">Connect on LinkedIn</a>
 </p>
