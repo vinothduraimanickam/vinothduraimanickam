@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 318" width="1080" height="318" role="img" aria-label="Vinoth Duraimanickam, VFX Artist, Prep and Compositing">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 318" width="1080" height="318" role="img" aria-label="Vinoth Duraimanickam, VFX Artist, Prep-Comp">
 <defs>
 <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#080f1d"/><stop offset=".65" stop-color="#13263c"/><stop offset="1" stop-color="#085258"/></linearGradient>
 <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" fill="none" stroke="#8ceada" opacity=".18"/></pattern>
@@ -9,8 +9,8 @@
 <g stroke="#70f8d5" fill="none"><path d="M815 59L1005 93L952 247L740 210Z" fill="#72ffdb" fill-opacity=".08" stroke-width="2"/><path d="M815 59L952 247M740 210L1005 93" stroke-dasharray="5 6"/><path d="M28 59V28H59M1021 28H1052V59M28 259V290H59M1021 290H1052V259" stroke-width="3"/></g>
 <use href="#point" x="815" y="59"/><use href="#point" x="1005" y="93"/><use href="#point" x="952" y="247"/><use href="#point" x="740" y="210"/>
 <g font-family="DejaVu Sans, sans-serif" fill="#f3fbff" font-weight="bold">
-<text x="66" y="69" font-size="20" fill="#70f8d5" letter-spacing="5">VFX ARTIST</text>
-<text x="62" y="145" font-size="74" letter-spacing="-2">Vinoth</text>
-<text x="62" y="210" font-size="61" letter-spacing="-2">Duraimanickam</text>
-<text x="66" y="265" font-size="22" fill="#b6d5e6" letter-spacing="4">PREP  /  COMPOSITING</text>
+<text x="66" y="69" font-size="20" fill="#70f8d5" letter-spacing="5">VINOTH DURAIMANICKAM</text>
+<text x="62" y="145" font-size="74" letter-spacing="-2">Prep-Comp</text>
+<text x="62" y="210" font-size="44" letter-spacing="2">VFX Artist</text>
+<text x="66" y="265" font-size="19" fill="#b6d5e6" letter-spacing="2">NUKEX  /  MOCHA PRO  /  SILHOUETTE</text>
 <text x="757" y="284" font-size="15" letter-spacing="3" fill="#70f8d5">PLANAR TRACK</text></g></svg>
