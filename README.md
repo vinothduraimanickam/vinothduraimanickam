@@ -3,13 +3,14 @@
 </p>
 
 <p align="center">
+  <strong>VFX Prep &amp; Paint Artist &nbsp; · &nbsp; Part-Time Compositor</strong><br/>
   <strong>Feature films &nbsp; · &nbsp; Streaming series &nbsp; · &nbsp; Commercials</strong><br/>
   <a href="https://www.linkedin.com/in/vinothduraimanickam">LinkedIn</a> &nbsp; / &nbsp; <a href="mailto:vinothduraimanickam@gmail.com">Email me</a>
 </p>
 
 ## 🎬 The details I paint out
 
-Hi, I’m Vinoth. I’m a **mid-level VFX Prep & Paint Artist** with **3+ years of experience** on Indian and international productions.
+Hi, I’m Vinoth. I’m a **mid-level VFX Prep & Paint Artist** with **3+ years of experience** on Indian and international productions. I also work part-time as a **Compositor** in NukeX.
 
 A wire can take a few seconds to spot and a lot longer to remove. It might cross a brick wall, pass over someone’s shoulder, then disappear into motion blur. Each part needs a different fix. That’s what I enjoy about prep and paint.
 
@@ -17,6 +18,7 @@ A wire can take a few seconds to spot and a lot longer to remove. It might cross
 
 | Specialty | What I pay attention to |
 | :--- | :--- |
+| **Compositing** | Blending painted elements into the original footage in NukeX, matching edges, grain and motion blur. |
 | **Wire & rig removal** | Rebuilding the surfaces behind the rig while keeping moving edges intact. |
 | **Object & reflection removal** | Replacing unwanted details while preserving the light, texture and reflections that belong in the shot. |
 | **Clean plates & patches** | Finding usable detail in nearby frames and rebuilding areas the camera never sees clearly. |
@@ -58,13 +60,13 @@ In NukeX, I match the patch to the surrounding plate and play the shot at full s
 
 | NukeX | Silhouette | Mocha Pro |
 | :--- | :--- | :--- |
-| Clean plate assembly, patch integration and compositing support | Frame-by-frame paint, detail fixes and edge repairs | Planar tracking, stabilization and tracking patches back into the shot |
+| Compositing, clean plate assembly and patch integration | Frame-by-frame paint, detail fixes and edge repairs | Planar tracking, stabilization and tracking patches back into the shot |
 
 **Tracking skills** &nbsp; · &nbsp; 2D tracking &nbsp; · &nbsp; 3D tracking
 
 ---
 
 <p align="center">
-  <strong>Working on a shot that needs cleanup?</strong><br/>
+  <strong>Working on a shot that needs cleanup or compositing?</strong><br/>
   <a href="mailto:vinothduraimanickam@gmail.com">Get in touch</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/vinothduraimanickam">Connect on LinkedIn</a>
 </p>
